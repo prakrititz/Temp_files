@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/prakrititz/Temp_files/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/prakrititz/Temp_files/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/prakrititz/Temp_files/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/prakrititz/Temp_files/tree/master/0542-01-matrix) |
 | [0727-minimum-window-subsequence](https://github.com/prakrititz/Temp_files/tree/master/0727-minimum-window-subsequence) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/prakrititz/Temp_files/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/prakrititz/Temp_files/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/prakrititz/Temp_files/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/prakrititz/Temp_files/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prakrititz/Temp_files/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/prakrititz/Temp_files/tree/master/0542-01-matrix) |
 | [0774-minimize-max-distance-to-gas-station](https://github.com/prakrititz/Temp_files/tree/master/0774-minimize-max-distance-to-gas-station) |
 | [0839-similar-string-groups](https://github.com/prakrititz/Temp_files/tree/master/0839-similar-string-groups) |
 | [0846-hand-of-straights](https://github.com/prakrititz/Temp_files/tree/master/0846-hand-of-straights) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/prakrititz/Temp_files/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0513-find-bottom-left-tree-value](https://github.com/prakrititz/Temp_files/tree/master/0513-find-bottom-left-tree-value) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/prakrititz/Temp_files/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0542-01-matrix](https://github.com/prakrititz/Temp_files/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/prakrititz/Temp_files/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/prakrititz/Temp_files/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/prakrititz/Temp_files/tree/master/0685-redundant-connection-ii) |
@@ -254,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/prakrititz/Temp_files/tree/master/0048-rotate-image) |
 | [0221-maximal-square](https://github.com/prakrititz/Temp_files/tree/master/0221-maximal-square) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/prakrititz/Temp_files/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0542-01-matrix](https://github.com/prakrititz/Temp_files/tree/master/0542-01-matrix) |
 | [1260-shift-2d-grid](https://github.com/prakrititz/Temp_files/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/prakrititz/Temp_files/tree/master/1301-number-of-paths-with-max-score) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/prakrititz/Temp_files/tree/master/3286-find-a-safe-walk-through-a-grid) |
